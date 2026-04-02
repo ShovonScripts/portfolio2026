@@ -1,0 +1,6 @@
+# robots.txt for https://jis.prodo.top
+User-agent: *
+Allow: /
+
+# Sitemap location
+Sitemap: https://jis.prodo.top/sitemap.xml

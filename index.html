@@ -1,0 +1,713 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Johirul Islam Shovon — Full-Stack Web Developer | Laravel & React Expert</title>
+
+    <!-- SEO -->
+    <meta name="description"
+        content="Full-Stack Web Developer building scalable web applications, digital platforms, and high-performing business websites. 30+ websites delivered across BD & UK." />
+    <meta name="keywords" content="Full-Stack Developer, Laravel Developer, React Developer, Web Application Development, Johirul Islam Shovon, PHP Developer, Dhaka Web Developer, Portfolio" />
+    <meta name="author" content="Johirul Islam Shovon" />
+    <meta name="theme-color" content="#000000" />
+    <link rel="canonical" href="https://jis.prodo.top" />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://jis.prodo.top" />
+    <meta property="og:title" content="Johirul Islam Shovon — Full-Stack Web Developer" />
+    <meta property="og:description"
+        content="Building scalable web applications and digital platforms for global businesses." />
+    <meta property="og:image" content="https://jis.prodo.top/assets/images/profile_avatar.png" />
+
+    <!-- Twitter -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:url" content="https://jis.prodo.top" />
+    <meta name="twitter:title" content="Johirul Islam Shovon — Full-Stack Web Developer" />
+    <meta name="twitter:description" content="Building scalable web applications and digital platforms for global businesses." />
+    <meta name="twitter:image" content="https://jis.prodo.top/assets/images/profile_avatar.png" />
+
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Johirul Islam Shovon",
+      "jobTitle": "Full-Stack Web Developer",
+      "url": "https://jis.prodo.top",
+      "sameAs": [
+        "https://linkedin.com/in/jishovon",
+        "https://github.com/ShovonScripts"
+      ],
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Dhaka",
+        "addressCountry": "Bangladesh"
+      },
+      "description": "Full-Stack Web Developer building scalable web applications and digital platforms.",
+      "knowsAbout": ["Laravel", "React", "Vue.js", "PHP", "MySQL", "Next.js", "WordPress"]
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "Johirul Islam Shovon Portfolio",
+      "url": "https://jis.prodo.top"
+    }
+    </script>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="assets/images/fav.png" />
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="css/styles.css" />
+</head>
+
+<body>
+
+    <!-- ===================== HEADER ===================== -->
+    <header class="header" id="header">
+        <div class="header-inner">
+            <a href="https://jis.prodo.top" class="logo" id="logo">
+                <span class="logo-base">jis</span><span class="logo-expand">.prodo.top</span>
+            </a>
+
+            <nav class="desktop-nav">
+                <a href="#about" class="nav-link">About</a>
+                <a href="#work" class="nav-link">Work</a>
+                <a href="#experience" class="nav-link">Experience</a>
+                <a href="#contact" class="btn btn-white">Let's Talk
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M7 17L17 7M17 7H7M17 7v10" />
+                    </svg>
+                </a>
+            </nav>
+
+            <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Open navigation menu">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M4 6h16M4 12h16M4 18h16" />
+                </svg>
+            </button>
+        </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu" id="mobile-menu">
+        <button class="close-btn" id="close-menu-btn" aria-label="Close navigation menu">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M18 6L6 18M6 6l12 12" />
+            </svg>
+        </button>
+        <a href="#about" class="mobile-link">About</a>
+        <a href="#work" class="mobile-link">Work</a>
+        <a href="#experience" class="mobile-link">Experience</a>
+        <a href="#contact" class="btn btn-white" style="margin-top:1rem;">Let's Talk
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M7 17L17 7M17 7H7M17 7v10" />
+            </svg>
+        </a>
+    </div>
+
+
+    <!-- ===================== HERO ===================== -->
+    <section class="hero">
+        <!-- Animated canvas background -->
+        <canvas class="hero-canvas" id="hero-canvas"></canvas>
+        <!-- Subtle dot-grid overlay -->
+        <div class="hero-grid-overlay"></div>
+        <!-- Radial glow blobs for atmosphere -->
+        <div class="hero-glow hero-glow--blue"></div>
+        <div class="hero-glow hero-glow--purple"></div>
+
+        <div class="hero-content">
+            <!-- LEFT: Text column -->
+            <div class="hero-text-col">
+                <div class="hero-eyebrow hero-reveal">
+                    <span class="status-dot"></span>
+                    Available for new projects
+                </div>
+
+                <h1 class="hero-headline hero-reveal">
+                    Building <span class="muted">scalable web applications</span> and digital platforms.
+                </h1>
+
+                <p class="hero-description hero-reveal">
+                    Full-Stack Web Developer &amp; AI Enthusiast collaborating with global businesses to deliver high-performing
+                    digital solutions.
+                </p>
+
+                <div class="hero-actions hero-reveal">
+                    <a href="#work" class="btn btn-white">
+                        See my work
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M5 12h14M12 5l7 7-7 7" />
+                        </svg>
+                    </a>
+                    <a href="https://github.com/ShovonScripts" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">
+                        GitHub Profile
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                            <path d="M7 17L17 7M17 7H7M17 7v10" />
+                        </svg>
+                    </a>
+                </div>
+
+                <div class="hero-stats hero-reveal">
+                    <div class="hero-stat">
+                        <div class="number">30+</div>
+                        <div class="label">Websites Built</div>
+                    </div>
+                    <div class="hero-stat">
+                        <div class="number">10+</div>
+                        <div class="label">Web Applications</div>
+                    </div>
+                    <div class="hero-stat">
+                        <div class="number">3+</div>
+                        <div class="label">Years Experience</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- RIGHT: Portrait image column -->
+            <div class="hero-portrait-col hero-reveal">
+                <div class="hero-portrait-frame">
+                    <img
+                        src="assets/images/profile_avatar.png"
+                        alt="Johirul Islam Shovon — Full-Stack Developer"
+                        class="hero-portrait-img"
+                    />
+                    <!-- Bottom fade so portrait blends into the black -->
+                    <div class="hero-portrait-fade"></div>
+                    <!-- Floating info badges -->
+                    <div class="hero-badge hero-badge--tl">
+                        <span class="hero-badge-dot"></span>
+                        Full-Stack Dev
+                    </div>
+                    <div class="hero-badge hero-badge--br">
+                        <span class="hero-badge-dot hero-badge-dot--accent"></span>
+                        AI Enthusiast
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ===================== ABOUT ===================== -->
+    <section id="about" class="section-light">
+        <div class="container section-inner">
+            <div class="section-label reveal">01 — About</div>
+
+            <div class="about-grid">
+                <div class="reveal">
+                    <h2 class="about-heading">
+                        I turn complex ideas into production&#8209;ready digital&nbsp;solutions.
+                    </h2>
+                </div>
+
+                <div class="reveal">
+                    <p class="about-text">
+                        Proficient in Laravel, Vue.js, React, Next.js, and modern web technologies with strong knowledge
+                        of backend architecture, database design, and deployment infrastructure. Developed 30+ websites
+                        and 10+ web applications for clients across Bangladesh and the UK.
+                    </p>
+
+                    <div class="skills-table stagger-children">
+                        <div class="skill-row reveal">
+                            <span class="skill-label">Frontend</span>
+                            <span class="skill-value">React, Vue.js, Next.js, Tailwind</span>
+                        </div>
+                        <div class="skill-row reveal">
+                            <span class="skill-label">Backend</span>
+                            <span class="skill-value">Laravel, PHP, REST APIs</span>
+                        </div>
+                        <div class="skill-row reveal">
+                            <span class="skill-label">Database</span>
+                            <span class="skill-value">MySQL, Supabase</span>
+                        </div>
+                        <div class="skill-row reveal">
+                            <span class="skill-label">CMS</span>
+                            <span class="skill-value">WordPress, WooCommerce</span>
+                        </div>
+                        <div class="skill-row reveal">
+                            <span class="skill-label">DevOps</span>
+                            <span class="skill-value">cPanel, VPS, DigitalOcean</span>
+                        </div>
+                        <div class="skill-row reveal">
+                            <span class="skill-label">AI & Tools</span>
+                            <span class="skill-value">AI automation, Git, Postman</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ===================== SELECTED WORK ===================== -->
+    <section id="work" class="section-light" style="padding-top: 0;">
+        <div class="container section-inner" style="padding-top: 0;">
+            <div class="work-heading-row reveal">
+                <div>
+                    <div class="section-label" style="margin-bottom:1.5rem;">02 — Selected Work</div>
+                    <h2 class="work-heading">Projects I've poured my craft into.</h2>
+                </div>
+                <a href="https://github.com/ShovonScripts" target="_blank" rel="noopener noreferrer" class="arrow-link"
+                    style="color: var(--gray-500);">
+                    View all on GitHub
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                        <path d="M7 17L17 7M17 7H7M17 7v10" />
+                    </svg>
+                </a>
+            </div>
+
+            <div class="projects-grid stagger-children">
+                <!-- Writer Pro -->
+                <a href="https://writer.prodo.top" target="_blank" rel="noopener noreferrer" class="project-card reveal">
+                    <div class="project-image">
+                        <img src="assets/images/writer_pro_preview.png" alt="Writer Pro — Author Publishing Platform" />
+                    </div>
+                    <div class="project-info">
+                        <div>
+                            <h3 class="project-title">Writer Pro</h3>
+                            <p class="project-subtitle">Author Publishing Platform</p>
+                        </div>
+                        <span class="project-tag">Laravel · Vue.js</span>
+                    </div>
+                </a>
+
+                <!-- Perfume Pro -->
+                <a href="https://rdf.prodo.top" target="_blank" rel="noopener noreferrer" class="project-card reveal">
+                    <div class="project-image">
+                        <img src="assets/images/perfume_pro_preview.png" alt="Perfume Pro — E-commerce Platform" />
+                    </div>
+                    <div class="project-info">
+                        <div>
+                            <h3 class="project-title">Perfume Pro</h3>
+                            <p class="project-subtitle">E-commerce Platform</p>
+                        </div>
+                        <span class="project-tag">Laravel · Blade</span>
+                    </div>
+                </a>
+
+                <!-- Anarjo Portal -->
+                <a href="https://anarjo.prodo.top" target="_blank" rel="noopener noreferrer" class="project-card reveal">
+                    <div class="project-image">
+                        <img src="assets/images/anarjo_portal_preview.png"
+                            alt="Anarjo Portal — Modern Publishing Portal" />
+                    </div>
+                    <div class="project-info">
+                        <div>
+                            <h3 class="project-title">Anarjo Portal</h3>
+                            <p class="project-subtitle">Modern Publishing Portal</p>
+                        </div>
+                        <span class="project-tag">React · Supabase</span>
+                    </div>
+                </a>
+
+                <!-- Prodo Blog -->
+                <a href="https://blog.prodo.top" target="_blank" rel="noopener noreferrer" class="project-card reveal">
+                    <div class="project-image">
+                        <img src="assets/images/prodo_blog_preview.png"
+                            alt="Prodo Blog — Content Publishing Platform" />
+                    </div>
+                    <div class="project-info">
+                        <div>
+                            <h3 class="project-title">Prodo Blog</h3>
+                            <p class="project-subtitle">Content Publishing Platform</p>
+                        </div>
+                        <span class="project-tag">React · TypeScript</span>
+                    </div>
+                </a>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ===================== LINKS TICKER ===================== -->
+    <div class="links-ticker" aria-label="Project links">
+        <div class="links-ticker__track" id="links-ticker-track">
+            <!-- Set 1 -->
+            <a href="https://writer.prodo.top"          target="_blank" rel="noopener noreferrer" class="ticker-link">Writer Pro <span class="ticker-arrow">↗</span></a>
+            <span class="ticker-sep">·</span>
+            <a href="https://rdf.prodo.top"             target="_blank" rel="noopener noreferrer" class="ticker-link">Perfume Pro <span class="ticker-arrow">↗</span></a>
+            <span class="ticker-sep">·</span>
+            <a href="https://anarjo.prodo.top"          target="_blank" rel="noopener noreferrer" class="ticker-link">Anarjo Portal <span class="ticker-arrow">↗</span></a>
+            <span class="ticker-sep">·</span>
+            <a href="https://blog.prodo.top"            target="_blank" rel="noopener noreferrer" class="ticker-link">Prodo Blog <span class="ticker-arrow">↗</span></a>
+            <span class="ticker-sep">·</span>
+            <a href="https://exceleducationcenter.com"  target="_blank" rel="noopener noreferrer" class="ticker-link">Excel Education <span class="ticker-arrow">↗</span></a>
+            <span class="ticker-sep">·</span>
+            <a href="https://eminentoverseas.uk"        target="_blank" rel="noopener noreferrer" class="ticker-link">Eminent Overseas <span class="ticker-arrow">↗</span></a>
+            <span class="ticker-sep">·</span>
+            <a href="https://momijiedu.com"             target="_blank" rel="noopener noreferrer" class="ticker-link">Momiji Edu <span class="ticker-arrow">↗</span></a>
+            <span class="ticker-sep">·</span>
+            <a href="https://ndc-agency.co.uk"          target="_blank" rel="noopener noreferrer" class="ticker-link">NDC Agency <span class="ticker-arrow">↗</span></a>
+            <span class="ticker-sep">·</span>
+            <a href="https://shofiqrahman.com/"         target="_blank" rel="noopener noreferrer" class="ticker-link">Shofiq Rahman <span class="ticker-arrow">↗</span></a>
+            <span class="ticker-sep">·</span>
+            <a href="https://primaryeducationnetwork.com/" target="_blank" rel="noopener noreferrer" class="ticker-link">Primary Education Network <span class="ticker-arrow">↗</span></a>
+            <span class="ticker-sep">·</span>
+            <a href="https://primaryeducationnews.com/" target="_blank" rel="noopener noreferrer" class="ticker-link">Primary Education News <span class="ticker-arrow">↗</span></a>
+            <span class="ticker-sep">·</span>
+            <a href="https://kaiserchowdhury.com/"      target="_blank" rel="noopener noreferrer" class="ticker-link">Kaiser Chowdhury <span class="ticker-arrow">↗</span></a>
+            <span class="ticker-sep">·</span>
+            <a href="https://mh.exceleducationcenter.com/" target="_blank" rel="noopener noreferrer" class="ticker-link">Excel Education MH <span class="ticker-arrow">↗</span></a>
+            <span class="ticker-sep">·</span>
+            <a href="https://mh.eminentoverseas.uk/"    target="_blank" rel="noopener noreferrer" class="ticker-link">Eminent Overseas MH <span class="ticker-arrow">↗</span></a>
+            <span class="ticker-sep">·</span>
+            <a href="https://stake.nasdigital.uk/"      target="_blank" rel="noopener noreferrer" class="ticker-link">Stake NAS Digital <span class="ticker-arrow">↗</span></a>
+            <span class="ticker-sep">·</span>
+            <a href="https://freedom.nasdigital.uk/"    target="_blank" rel="noopener noreferrer" class="ticker-link">Freedom NAS Digital <span class="ticker-arrow">↗</span></a>
+            <span class="ticker-sep">·</span>
+            <!-- Set 2 — duplicate for seamless loop -->
+            <a href="https://writer.prodo.top"          target="_blank" rel="noopener noreferrer" class="ticker-link">Writer Pro <span class="ticker-arrow">↗</span></a>
+            <span class="ticker-sep">·</span>
+            <a href="https://rdf.prodo.top"             target="_blank" rel="noopener noreferrer" class="ticker-link">Perfume Pro <span class="ticker-arrow">↗</span></a>
+            <span class="ticker-sep">·</span>
+            <a href="https://anarjo.prodo.top"          target="_blank" rel="noopener noreferrer" class="ticker-link">Anarjo Portal <span class="ticker-arrow">↗</span></a>
+            <span class="ticker-sep">·</span>
+            <a href="https://blog.prodo.top"            target="_blank" rel="noopener noreferrer" class="ticker-link">Prodo Blog <span class="ticker-arrow">↗</span></a>
+            <span class="ticker-sep">·</span>
+            <a href="https://exceleducationcenter.com"  target="_blank" rel="noopener noreferrer" class="ticker-link">Excel Education <span class="ticker-arrow">↗</span></a>
+            <span class="ticker-sep">·</span>
+            <a href="https://eminentoverseas.uk"        target="_blank" rel="noopener noreferrer" class="ticker-link">Eminent Overseas <span class="ticker-arrow">↗</span></a>
+            <span class="ticker-sep">·</span>
+            <a href="https://momijiedu.com"             target="_blank" rel="noopener noreferrer" class="ticker-link">Momiji Edu <span class="ticker-arrow">↗</span></a>
+            <span class="ticker-sep">·</span>
+            <a href="https://ndc-agency.co.uk"          target="_blank" rel="noopener noreferrer" class="ticker-link">NDC Agency <span class="ticker-arrow">↗</span></a>
+            <span class="ticker-sep">·</span>
+            <a href="https://shofiqrahman.com/"         target="_blank" rel="noopener noreferrer" class="ticker-link">Shofiq Rahman <span class="ticker-arrow">↗</span></a>
+            <span class="ticker-sep">·</span>
+            <a href="https://primaryeducationnetwork.com/" target="_blank" rel="noopener noreferrer" class="ticker-link">Primary Education Network <span class="ticker-arrow">↗</span></a>
+            <span class="ticker-sep">·</span>
+            <a href="https://primaryeducationnews.com/" target="_blank" rel="noopener noreferrer" class="ticker-link">Primary Education News <span class="ticker-arrow">↗</span></a>
+            <span class="ticker-sep">·</span>
+            <a href="https://kaiserchowdhury.com/"      target="_blank" rel="noopener noreferrer" class="ticker-link">Kaiser Chowdhury <span class="ticker-arrow">↗</span></a>
+            <span class="ticker-sep">·</span>
+            <a href="https://mh.exceleducationcenter.com/" target="_blank" rel="noopener noreferrer" class="ticker-link">Excel Education MH <span class="ticker-arrow">↗</span></a>
+            <span class="ticker-sep">·</span>
+            <a href="https://mh.eminentoverseas.uk/"    target="_blank" rel="noopener noreferrer" class="ticker-link">Eminent Overseas MH <span class="ticker-arrow">↗</span></a>
+            <span class="ticker-sep">·</span>
+            <a href="https://stake.nasdigital.uk/"      target="_blank" rel="noopener noreferrer" class="ticker-link">Stake NAS Digital <span class="ticker-arrow">↗</span></a>
+            <span class="ticker-sep">·</span>
+            <a href="https://freedom.nasdigital.uk/"    target="_blank" rel="noopener noreferrer" class="ticker-link">Freedom NAS Digital <span class="ticker-arrow">↗</span></a>
+            <span class="ticker-sep">·</span>
+        </div>
+    </div>
+
+
+    <!-- ===================== GRAPHICS DESIGN ===================== -->
+    <section id="graphics" class="section-light">
+        <div class="container section-inner" style="padding-bottom: 0;">
+            <div class="graphics-header reveal">
+                <div class="section-label" style="margin-bottom:1.5rem;">03 — Graphics Design</div>
+                <h2 class="graphics-heading">
+                    Visual communication that captures attention.
+                </h2>
+            </div>
+        </div>
+
+        <div class="graphics-marquee-container reveal">
+            <div class="graphics-marquee-track">
+                <!-- Set 1 -->
+                <div class="graphics-card"><img src="assets/images/graphic_demo_1.jpg" alt="Graphic Design Demo 1" /></div>
+                <div class="graphics-card"><img src="assets/images/graphic_demo_2.jpg" alt="Graphic Design Demo 2" /></div>
+                <div class="graphics-card"><img src="assets/images/graphic_demo_3.jpg" alt="Graphic Design Demo 3" /></div>
+                <div class="graphics-card"><img src="assets/images/graphic_demo_4.jpg" alt="Graphic Design Demo 4" /></div>
+                <div class="graphics-card"><img src="assets/images/graphic_demo_5.jpg" alt="Graphic Design Demo 5" /></div>
+                <!-- Set 2 for seamless loop -->
+                <div class="graphics-card"><img src="assets/images/graphic_demo_1.jpg" alt="Graphic Design Demo 1" /></div>
+                <div class="graphics-card"><img src="assets/images/graphic_demo_2.jpg" alt="Graphic Design Demo 2" /></div>
+                <div class="graphics-card"><img src="assets/images/graphic_demo_3.jpg" alt="Graphic Design Demo 3" /></div>
+                <div class="graphics-card"><img src="assets/images/graphic_demo_4.jpg" alt="Graphic Design Demo 4" /></div>
+                <div class="graphics-card"><img src="assets/images/graphic_demo_5.jpg" alt="Graphic Design Demo 5" /></div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ===================== EXPERIENCE ===================== -->
+
+    <section id="experience" class="section-dark">
+        <div class="container section-inner">
+            <div class="experience-header reveal">
+                <div>
+                    <div class="section-label" style="margin-bottom:1.5rem; color: var(--gray-500);">04 — Experience
+                    </div>
+                    <h2 class="experience-heading">
+                        Delivering impactful solutions across timezones and&nbsp;industries.
+                    </h2>
+                </div>
+                <div class="swipe-hint">
+                    Drag to explore
+                    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M5 12h14M12 5l7 7-7 7" />
+                    </svg>
+                </div>
+            </div>
+
+            <div class="scroll-track reveal">
+                <!-- Card 1 -->
+                <div class="exp-card">
+                    <div>
+                        <div class="exp-date">Jan 2026 — Present · Dhaka, BD</div>
+                        <h3 class="exp-company">Excel Education Center</h3>
+                        <p class="exp-role">Full-Stack Dev & Digital Systems Lead</p>
+                        <p class="exp-description">
+                            Led development of digital platforms for Japanese language training and international
+                            education consultancy. Built exceleducationcenter.com, eminentoverseas.uk, momijiedu.com,
+                            and the student management web app.
+                        </p>
+                    </div>
+                    <a href="https://exceleducationcenter.com" target="_blank" rel="noopener noreferrer" class="exp-link">
+                        Visit Site
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M7 17L17 7M17 7H7M17 7v10" />
+                        </svg>
+                    </a>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="exp-card">
+                    <div>
+                        <div class="exp-date">Jan 2024 — Dec 2025 · UK (Remote)</div>
+                        <h3 class="exp-company">Nasir Digital Consultancy</h3>
+                        <p class="exp-role">Full-Stack Web Developer</p>
+                        <p class="exp-description">
+                            Developed 15+ websites and digital platforms for international clients. Built scalable
+                            business platforms using Laravel, supporting business growth and digital transformation
+                            initiatives.
+                        </p>
+                    </div>
+                    <a href="https://ndc-agency.co.uk" target="_blank" rel="noopener noreferrer" class="exp-link">
+                        Visit Site
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M7 17L17 7M17 7H7M17 7v10" />
+                        </svg>
+                    </a>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="exp-card">
+                    <div>
+                        <div class="exp-date">Apr 2025 — Jul 2025 · UK (Remote)</div>
+                        <h3 class="exp-company">Way to Success</h3>
+                        <p class="exp-role">Web Developer & Content Strategist</p>
+                        <p class="exp-description">
+                            Contributed to business websites and digital content strategies supporting entrepreneurs and
+                            coaching platforms. Developed WordPress sites, landing pages, and SEO-optimized content.
+                        </p>
+                    </div>
+                    <a href="https://waystosuccess.co.uk" target="_blank" rel="noopener noreferrer" class="exp-link">
+                        Visit Site
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M7 17L17 7M17 7H7M17 7v10" />
+                        </svg>
+                    </a>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="exp-card">
+                    <div>
+                        <div class="exp-date">Sept 2024 — Mar 2025 · UK</div>
+                        <h3 class="exp-company">Bestlink Business Center</h3>
+                        <p class="exp-role">Content Writer & Digital Support</p>
+                        <p class="exp-description">
+                            Produced business documentation and digital marketing materials, designed promotional
+                            graphics, and supported digital workflow coordination.
+                        </p>
+                    </div>
+                    <a href="https://bestlink.co.uk" target="_blank" rel="noopener noreferrer" class="exp-link">
+                        Visit Site
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M7 17L17 7M17 7H7M17 7v10" />
+                        </svg>
+                    </a>
+                </div>
+
+                <!-- Card 5 -->
+                <div class="exp-card">
+                    <div>
+                        <div class="exp-date">2022 — 2023 · UK (Remote)</div>
+                        <h3 class="exp-company">Get Skills Ltd</h3>
+                        <p class="exp-role">Virtual Administrator</p>
+                        <p class="exp-description">
+                            Managed CRM records, employee onboarding, and administrative databases. Coordinated with
+                            local councils and supported the development of websites, landing pages, and digital
+                            funnels.
+                        </p>
+                    </div>
+                    <a href="https://getskills.uk" target="_blank" rel="noopener noreferrer" class="exp-link">
+                        Visit Site
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M7 17L17 7M17 7H7M17 7v10" />
+                        </svg>
+                    </a>
+                </div>
+
+                <!-- Card 6 -->
+                <div class="exp-card">
+                    <div>
+                        <div class="exp-date">2018 — 2022 · Dhaka, BD</div>
+                        <h3 class="exp-company">Anarjo Publications Ltd.</h3>
+                        <p class="exp-role">Publishing & Operations Support</p>
+                        <p class="exp-description">
+                            Assisted with publishing operations, editorial coordination, and manuscript preparation.
+                            Supported book promotion campaigns including the Ekushey Book Fair.
+                        </p>
+                    </div>
+                    <a href="https://anarjo.com" target="_blank" rel="noopener noreferrer" class="exp-link">
+                        Visit Site
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M7 17L17 7M17 7H7M17 7v10" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ===================== EDUCATION & REFERENCES ===================== -->
+    <section class="section-dark" style="margin-top: 0; border-radius: 0;">
+        <div class="container section-inner" style="padding-top: 2rem; border-top: 1px solid var(--black-700);">
+            <div class="split-grid">
+
+                <!-- Education -->
+                <div class="reveal">
+                    <div class="section-label" style="color: var(--gray-500);">05 — Education</div>
+
+                    <div class="edu-item">
+                        <h3 class="edu-title">Diploma in Web Application Development</h3>
+                        <p class="edu-institution">IsDB-BISEW IT Scholarship Programme · 2024–2025</p>
+                        <p class="edu-tech">Training: Laravel, React, Vue.js, PHP, WordPress, JavaScript, HTML, CSS,
+                            MySQL.</p>
+                    </div>
+
+                    <div class="edu-item">
+                        <h3 class="edu-title">Master of Arts — English Language & Literature</h3>
+                        <p class="edu-institution">University of Dhaka (Kabi Nazrul Govt. College) · 2023–2024</p>
+                    </div>
+
+                    <div class="edu-item">
+                        <h3 class="edu-title">Bachelor of Arts — English Language & Literature</h3>
+                        <p class="edu-institution">University of Dhaka (Kabi Nazrul Govt. College) · 2019–2023</p>
+                    </div>
+                </div>
+
+                <!-- References -->
+                <div class="reveal">
+                    <div class="section-label" style="color: var(--gray-500);">06 — References</div>
+
+                    <div class="refs-grid">
+                        <div class="ref-card">
+                            <p class="ref-name">Mohammad Moshaidul Islam</p>
+                            <p class="ref-role">Consultant (WDPF) — IsDB-BISEW</p>
+                        </div>
+                        <div class="ref-card">
+                            <p class="ref-name">Amanur Rahman Aman</p>
+                            <p class="ref-role">Faculty Member (WDPF) — IsDB-BISEW</p>
+                        </div>
+                        <div class="ref-card">
+                            <p class="ref-name">Mr. Nasir</p>
+                            <p class="ref-role">Founder — Nasir Digital Consultancy (UK)</p>
+                        </div>
+                        <div class="ref-card">
+                            <p class="ref-name">Wilford Itai Chinenzura</p>
+                            <p class="ref-role">Director — Get Skills Ltd (UK)</p>
+                        </div>
+                        <div class="ref-card">
+                            <p class="ref-name">Shofiq Rahman</p>
+                            <p class="ref-role">Director — Anarjo Publications Ltd</p>
+                        </div>
+                        <div class="ref-card">
+                            <p class="ref-name">Prof. Milki Amatun Mogni</p>
+                            <p class="ref-role">Faculty — Kabi Nazrul Govt. College</p>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ===================== MARQUEE ===================== -->
+    <div class="marquee-section">
+        <div class="marquee-track">
+            <span class="marquee-item"><span class="dot"></span>OPEN FOR WORK</span>
+            <span class="marquee-item"><span class="dot"></span>LET'S COLLABORATE</span>
+            <span class="marquee-item"><span class="dot"></span>OPEN FOR WORK</span>
+            <span class="marquee-item"><span class="dot"></span>LET'S COLLABORATE</span>
+        </div>
+    </div>
+
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer id="contact" class="footer">
+        <div class="container footer-inner">
+            <div class="footer-grid">
+
+                <div>
+                    <h2 class="footer-cta-heading">Let's build<br>something great.</h2>
+                    <p class="footer-cta-text">Ready to transform your ideas into production-ready digital solutions?
+                        I'd love to hear about your project.</p>
+                    <a href="mailto:jishovon@gmail.com" class="btn btn-dark">
+                        Email Me
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M7 17L17 7M17 7H7M17 7v10" />
+                        </svg>
+                    </a>
+                </div>
+
+                <div>
+                    <h4 class="footer-col-title">Connect</h4>
+                    <div class="footer-links">
+                        <a href="https://linkedin.com/in/jishovon" target="_blank" rel="noopener noreferrer">
+                            LinkedIn
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M7 17L17 7M17 7H7M17 7v10" />
+                            </svg>
+                        </a>
+                        <a href="https://github.com/ShovonScripts" target="_blank" rel="noopener noreferrer">
+                            GitHub
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M7 17L17 7M17 7H7M17 7v10" />
+                            </svg>
+                        </a>
+                        <a href="https://jis.prodo.top" target="_blank" rel="noopener noreferrer">
+                            Portfolio
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M7 17L17 7M17 7H7M17 7v10" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div>
+                    <h4 class="footer-col-title">Contact</h4>
+                    <div class="footer-contact-item">36 Kazi Abdur Rouf Road, Kaltabazar, Dhaka 1100</div>
+                    <div class="footer-contact-item">+880 1733-956590</div>
+                    <div class="footer-contact-item">jishovon@gmail.com</div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Johirul Islam Shovon. All rights reserved.</p>
+                <p>Crafted by <a href="https://prodo.top" target="_blank" rel="noopener">ProDo</a></p>
+            </div>
+        </div>
+    </footer>
+
+
+    <script src="js/main.js"></script>
+</body>
+
+</html>
